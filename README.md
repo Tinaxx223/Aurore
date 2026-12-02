@@ -60,7 +60,7 @@ applications GTK et écran de verrouillage. Les fonds d'écran sont dessinés au
 
 | | |
 |---|---|
-| 🖥️ **Bureau** | Hyprland, barre Waybar (4 styles), panneau rapide (Wi-Fi, son, Bluetooth, notifications), lanceur, captures d'écran, presse-papiers |
+| 🖥️ **Bureau** | Hyprland, barre Waybar (4 styles, couleur de chaque élément au choix), vue d'ensemble des bureaux, panneau rapide (Wi-Fi, son, Bluetooth, notifications), lanceur, captures d'écran, presse-papiers |
 | ⚙️ **Réglages** | Apparence, barre, fenêtres, écran de connexion, écrans, son, réseau, Bluetooth, clavier et souris, énergie, pilotes, applications par défaut, sauvegardes, date et heure |
 | 🛍️ **Logithèque** | Tout le catalogue Flathub avec fiches et captures, les logiciels Debian, installations en file d'attente, mises à jour |
 | 💿 **Installateur** | À côté de Windows, sur une partition ou sur tout le disque · UEFI et BIOS · Secure Boot |
@@ -82,6 +82,7 @@ applications GTK et écran de verrouillage. Les fonds d'écran sont dessinés au
 | <kbd>Super</kbd> + <kbd>I</kbd> | Réglages |
 | <kbd>Super</kbd> + <kbd>S</kbd> | Logithèque |
 | <kbd>Super</kbd> + <kbd>N</kbd> | Panneau rapide |
+| <kbd>Super</kbd> + <kbd>Tab</kbd> | Vue d'ensemble des bureaux |
 | <kbd>Super</kbd> + <kbd>L</kbd> | Verrouiller |
 | <kbd>Super</kbd> + <kbd>F1</kbd> | Tous les raccourcis |
 
@@ -179,6 +180,7 @@ cd ~/Téléchargements && tar -xzf aurore-maj.tar.gz && sudo python3 aurore-maj/
 |---|---|
 | `hypr-live-update` | Met à jour Debian, Flathub et Aurore |
 | `hypr-live-maj verifier` | Une nouvelle version d'Aurore est-elle sortie ? |
+| `hypr-live-vue` | Vue d'ensemble des bureaux |
 | `hypr-live-reglages` | Ouvre les Réglages |
 | `hypr-live-logitheque` | Ouvre la Logithèque |
 | `hypr-live-theme --help` | Moteur de thèmes en ligne de commande |
