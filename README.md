@@ -45,7 +45,7 @@ on change de thème, de barre, d'écran ou de clavier en quelques clics, et tout
   </tr>
 </table>
 
-### 13 thèmes, avec leurs fonds d'écran
+### 13 thèmes, les tiens, ou celui de ton fond d'écran
 
 <p align="center">
   <img src="docs/themes.png" alt="Thèmes d'Aurore" width="100%">
@@ -53,6 +53,7 @@ on change de thème, de barre, d'écran ou de clavier en quelques clics, et tout
 
 Chaque thème change tout le bureau d'un coup : barre, fenêtres, terminal, notifications, lanceur,
 applications GTK et écran de verrouillage. Les fonds d'écran sont dessinés aux couleurs de chaque thème.
+Tu peux aussi **créer ton thème** (Réglages › Apparence) ou **tirer le thème de ton fond d'écran**.
 
 ---
 
@@ -60,7 +61,7 @@ applications GTK et écran de verrouillage. Les fonds d'écran sont dessinés au
 
 | | |
 |---|---|
-| 🖥️ **Bureau** | Hyprland, barre Waybar (4 styles, couleur de chaque élément au choix), vue d'ensemble des bureaux, panneau rapide (Wi-Fi, son, Bluetooth, notifications), lanceur, captures d'écran, presse-papiers |
+| 🖥️ **Bureau** | Hyprland, barre Waybar (en haut, en bas ou sur le côté, 4 styles, couleur de chaque élément, météo, mises à jour, température), vue d'ensemble des bureaux, panneau rapide (Wi-Fi, son, Bluetooth, notifications), lanceur, captures d'écran, presse-papiers |
 | ⚙️ **Réglages** | Apparence, barre, fenêtres, écran de connexion, écrans, son, réseau, Bluetooth, clavier et souris, énergie, pilotes, applications par défaut, sauvegardes, date et heure |
 | 🛍️ **Logithèque** | Tout le catalogue Flathub avec fiches et captures, les logiciels Debian, installations en file d'attente, mises à jour |
 | 💿 **Installateur** | À côté de Windows, sur une partition ou sur tout le disque · UEFI et BIOS · Secure Boot |
