@@ -45,14 +45,15 @@ on change de thème, de barre, d'écran ou de clavier en quelques clics, et tout
   </tr>
 </table>
 
-### 13 thèmes, les tiens, ou celui de ton fond d'écran
+### Heure bleue, et 16 autres thèmes
 
 <p align="center">
   <img src="docs/themes.png" alt="Thèmes d'Aurore" width="100%">
 </p>
 
-Chaque thème change tout le bureau d'un coup : barre, fenêtres, terminal, notifications, lanceur,
-applications GTK et écran de verrouillage. Les fonds d'écran sont dessinés aux couleurs de chaque thème.
+Le thème d'Aurore, **Heure bleue**, reprend le ciel juste avant le lever du jour : une seule couleur vive,
+le reste en nuances calmes. Chaque thème change tout le bureau d'un coup : barre, fenêtres, terminal,
+notifications, lanceur, applications GTK et écran de verrouillage, avec des montagnes à ses couleurs en fond d'écran.
 Tu peux aussi **créer ton thème** (Réglages › Apparence) ou **tirer le thème de ton fond d'écran**.
 
 ---
